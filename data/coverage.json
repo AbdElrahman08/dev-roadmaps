@@ -1,5 +1,5 @@
 {
- "repo_commit": "7cfd86d20026a4b5e882969b481a5a5618302009",
+ "repo_commit": "da4bd157ba35bd0c4b9d59bfe1e0062e6f4e46bb",
  "roadmaps": [
   {
    "slug": "ai-agents",
@@ -10,9 +10,9 @@
    "repo_topics": 102,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 287,
+   "repo_resource_links": 285,
    "page_resource_buttons": 0,
-   "inventory_resources": 289
+   "inventory_resources": 287
   },
   {
    "slug": "ai-data-scientist",
@@ -36,9 +36,9 @@
    "repo_topics": 192,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 491,
+   "repo_resource_links": 489,
    "page_resource_buttons": 1,
-   "inventory_resources": 501
+   "inventory_resources": 499
   },
   {
    "slug": "ai-product-builder",
@@ -62,9 +62,9 @@
    "repo_topics": 64,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 206,
+   "repo_resource_links": 196,
    "page_resource_buttons": 0,
-   "inventory_resources": 206
+   "inventory_resources": 196
   },
   {
    "slug": "android",
@@ -75,9 +75,9 @@
    "repo_topics": 114,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 206,
+   "repo_resource_links": 204,
    "page_resource_buttons": 0,
-   "inventory_resources": 210
+   "inventory_resources": 208
   },
   {
    "slug": "angular",
@@ -88,9 +88,9 @@
    "repo_topics": 159,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 414,
+   "repo_resource_links": 411,
    "page_resource_buttons": 0,
-   "inventory_resources": 418
+   "inventory_resources": 415
   },
   {
    "slug": "api-design",
@@ -114,9 +114,9 @@
    "repo_topics": 146,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 357,
+   "repo_resource_links": 351,
    "page_resource_buttons": 1,
-   "inventory_resources": 374
+   "inventory_resources": 368
   },
   {
    "slug": "aws",
@@ -127,9 +127,9 @@
    "repo_topics": 101,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 124,
+   "repo_resource_links": 123,
    "page_resource_buttons": 0,
-   "inventory_resources": 125
+   "inventory_resources": 124
   },
   {
    "slug": "backend",
@@ -140,9 +140,9 @@
    "repo_topics": 156,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 527,
+   "repo_resource_links": 526,
    "page_resource_buttons": 0,
-   "inventory_resources": 529
+   "inventory_resources": 528
   },
   {
    "slug": "backend-beginner",
@@ -179,9 +179,9 @@
    "repo_topics": 127,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 398,
+   "repo_resource_links": 391,
    "page_resource_buttons": 0,
-   "inventory_resources": 400
+   "inventory_resources": 393
   },
   {
    "slug": "c",
@@ -192,22 +192,22 @@
    "repo_topics": 145,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 337,
+   "repo_resource_links": 336,
    "page_resource_buttons": 0,
-   "inventory_resources": 350
+   "inventory_resources": 349
   },
   {
    "slug": "claude-code",
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 138,
+   "page_topics": 139,
    "repo_topics": 149,
-   "topics_only_in_page": 0,
+   "topics_only_in_page": 1,
    "topics_only_in_repo": 11,
-   "repo_resource_links": 452,
+   "repo_resource_links": 451,
    "page_resource_buttons": 0,
-   "inventory_resources": 456
+   "inventory_resources": 455
   },
   {
    "slug": "cloud-computing",
@@ -231,9 +231,9 @@
    "repo_topics": 97,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 210,
+   "repo_resource_links": 207,
    "page_resource_buttons": 2,
-   "inventory_resources": 213
+   "inventory_resources": 210
   },
   {
    "slug": "code-review",
@@ -257,9 +257,9 @@
    "repo_topics": 116,
    "topics_only_in_page": 1,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 231,
+   "repo_resource_links": 235,
    "page_resource_buttons": 0,
-   "inventory_resources": 231
+   "inventory_resources": 235
   },
   {
    "slug": "computer-science",
@@ -270,9 +270,9 @@
    "repo_topics": 188,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 490,
+   "repo_resource_links": 472,
    "page_resource_buttons": 1,
-   "inventory_resources": 499
+   "inventory_resources": 481
   },
   {
    "slug": "cpp",
@@ -283,9 +283,9 @@
    "repo_topics": 128,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 153,
+   "repo_resource_links": 182,
    "page_resource_buttons": 1,
-   "inventory_resources": 209
+   "inventory_resources": 238
   },
   {
    "slug": "css",
@@ -305,13 +305,13 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 123,
-   "repo_topics": 122,
-   "topics_only_in_page": 2,
+   "page_topics": 124,
+   "repo_topics": 124,
+   "topics_only_in_page": 1,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 295,
+   "repo_resource_links": 298,
    "page_resource_buttons": 0,
-   "inventory_resources": 295
+   "inventory_resources": 298
   },
   {
    "slug": "cyber-security",
@@ -322,9 +322,9 @@
    "repo_topics": 301,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 680,
+   "repo_resource_links": 677,
    "page_resource_buttons": 0,
-   "inventory_resources": 690
+   "inventory_resources": 687
   },
   {
    "slug": "data-analyst",
@@ -335,9 +335,9 @@
    "repo_topics": 102,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 3,
-   "repo_resource_links": 198,
+   "repo_resource_links": 196,
    "page_resource_buttons": 0,
-   "inventory_resources": 208
+   "inventory_resources": 206
   },
   {
    "slug": "data-engineer",
@@ -348,9 +348,9 @@
    "repo_topics": 187,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 3,
-   "repo_resource_links": 394,
+   "repo_resource_links": 392,
    "page_resource_buttons": 0,
-   "inventory_resources": 426
+   "inventory_resources": 424
   },
   {
    "slug": "datastructures-and-algorithms",
@@ -361,9 +361,9 @@
    "repo_topics": 107,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 114,
+   "repo_resource_links": 149,
    "page_resource_buttons": 0,
-   "inventory_resources": 174
+   "inventory_resources": 209
   },
   {
    "slug": "design-system",
@@ -387,9 +387,9 @@
    "repo_topics": 140,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 419,
+   "repo_resource_links": 418,
    "page_resource_buttons": 0,
-   "inventory_resources": 420
+   "inventory_resources": 419
   },
   {
    "slug": "devops-beginner",
@@ -400,9 +400,9 @@
    "repo_topics": 13,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 66,
+   "repo_resource_links": 64,
    "page_resource_buttons": 0,
-   "inventory_resources": 67
+   "inventory_resources": 65
   },
   {
    "slug": "devrel",
@@ -413,9 +413,9 @@
    "repo_topics": 142,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 131,
+   "repo_resource_links": 128,
    "page_resource_buttons": 1,
-   "inventory_resources": 215
+   "inventory_resources": 212
   },
   {
    "slug": "devsecops",
@@ -426,9 +426,9 @@
    "repo_topics": 94,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 302,
+   "repo_resource_links": 301,
    "page_resource_buttons": 0,
-   "inventory_resources": 316
+   "inventory_resources": 315
   },
   {
    "slug": "django",
@@ -439,9 +439,9 @@
    "repo_topics": 113,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 393,
+   "repo_resource_links": 391,
    "page_resource_buttons": 0,
-   "inventory_resources": 394
+   "inventory_resources": 392
   },
   {
    "slug": "docker",
@@ -452,9 +452,9 @@
    "repo_topics": 56,
    "topics_only_in_page": 1,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 150,
+   "repo_resource_links": 147,
    "page_resource_buttons": 1,
-   "inventory_resources": 154
+   "inventory_resources": 151
   },
   {
    "slug": "elasticsearch",
@@ -465,9 +465,9 @@
    "repo_topics": 113,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 431,
+   "repo_resource_links": 426,
    "page_resource_buttons": 0,
-   "inventory_resources": 433
+   "inventory_resources": 428
   },
   {
    "slug": "engineering-manager",
@@ -478,9 +478,9 @@
    "repo_topics": 133,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 16,
+   "repo_resource_links": 18,
    "page_resource_buttons": 0,
-   "inventory_resources": 141
+   "inventory_resources": 143
   },
   {
    "slug": "flutter",
@@ -491,9 +491,9 @@
    "repo_topics": 108,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 223,
+   "repo_resource_links": 220,
    "page_resource_buttons": 0,
-   "inventory_resources": 226
+   "inventory_resources": 223
   },
   {
    "slug": "forward-deployed-engineer",
@@ -504,9 +504,9 @@
    "repo_topics": 97,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 3,
-   "repo_resource_links": 315,
+   "repo_resource_links": 312,
    "page_resource_buttons": 0,
-   "inventory_resources": 319
+   "inventory_resources": 316
   },
   {
    "slug": "frontend",
@@ -517,9 +517,9 @@
    "repo_topics": 120,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 394,
+   "repo_resource_links": 396,
    "page_resource_buttons": 0,
-   "inventory_resources": 395
+   "inventory_resources": 397
   },
   {
    "slug": "frontend-beginner",
@@ -530,9 +530,9 @@
    "repo_topics": 9,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 38,
+   "repo_resource_links": 37,
    "page_resource_buttons": 0,
-   "inventory_resources": 38
+   "inventory_resources": 37
   },
   {
    "slug": "full-stack",
@@ -556,9 +556,9 @@
    "repo_topics": 144,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 266,
+   "repo_resource_links": 258,
    "page_resource_buttons": 1,
-   "inventory_resources": 283
+   "inventory_resources": 275
   },
   {
    "slug": "git-github",
@@ -569,9 +569,9 @@
    "repo_topics": 155,
    "topics_only_in_page": 1,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 351,
+   "repo_resource_links": 350,
    "page_resource_buttons": 0,
-   "inventory_resources": 354
+   "inventory_resources": 353
   },
   {
    "slug": "git-github-beginner",
@@ -595,9 +595,9 @@
    "repo_topics": 172,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 473,
+   "repo_resource_links": 471,
    "page_resource_buttons": 0,
-   "inventory_resources": 475
+   "inventory_resources": 473
   },
   {
    "slug": "graphql",
@@ -608,9 +608,9 @@
    "repo_topics": 66,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 85,
+   "repo_resource_links": 82,
    "page_resource_buttons": 0,
-   "inventory_resources": 87
+   "inventory_resources": 84
   },
   {
    "slug": "html",
@@ -621,9 +621,9 @@
    "repo_topics": 88,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 189,
+   "repo_resource_links": 186,
    "page_resource_buttons": 0,
-   "inventory_resources": 189
+   "inventory_resources": 186
   },
   {
    "slug": "inference-engineering",
@@ -634,9 +634,9 @@
    "repo_topics": 142,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 482,
+   "repo_resource_links": 471,
    "page_resource_buttons": 0,
-   "inventory_resources": 488
+   "inventory_resources": 477
   },
   {
    "slug": "ios",
@@ -647,9 +647,9 @@
    "repo_topics": 170,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 379,
+   "repo_resource_links": 376,
    "page_resource_buttons": 1,
-   "inventory_resources": 407
+   "inventory_resources": 404
   },
   {
    "slug": "java",
@@ -660,9 +660,9 @@
    "repo_topics": 88,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 182,
+   "repo_resource_links": 181,
    "page_resource_buttons": 0,
-   "inventory_resources": 188
+   "inventory_resources": 187
   },
   {
    "slug": "javascript",
@@ -725,9 +725,9 @@
    "repo_topics": 137,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 403,
+   "repo_resource_links": 402,
    "page_resource_buttons": 0,
-   "inventory_resources": 432
+   "inventory_resources": 431
   },
   {
    "slug": "linux",
@@ -738,9 +738,9 @@
    "repo_topics": 102,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 294,
+   "repo_resource_links": 293,
    "page_resource_buttons": 0,
-   "inventory_resources": 295
+   "inventory_resources": 294
   },
   {
    "slug": "machine-learning",
@@ -751,9 +751,9 @@
    "repo_topics": 150,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 332,
+   "repo_resource_links": 333,
    "page_resource_buttons": 0,
-   "inventory_resources": 354
+   "inventory_resources": 355
   },
   {
    "slug": "mlops",
@@ -777,9 +777,9 @@
    "repo_topics": 106,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 284,
+   "repo_resource_links": 275,
    "page_resource_buttons": 0,
-   "inventory_resources": 286
+   "inventory_resources": 277
   },
   {
    "slug": "network-engineer",
@@ -790,9 +790,9 @@
    "repo_topics": 197,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 459,
+   "repo_resource_links": 454,
    "page_resource_buttons": 0,
-   "inventory_resources": 468
+   "inventory_resources": 463
   },
   {
    "slug": "nextjs",
@@ -803,9 +803,9 @@
    "repo_topics": 94,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 188,
+   "repo_resource_links": 187,
    "page_resource_buttons": 0,
-   "inventory_resources": 189
+   "inventory_resources": 188
   },
   {
    "slug": "nodejs",
@@ -855,9 +855,9 @@
    "repo_topics": 170,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 371,
+   "repo_resource_links": 369,
    "page_resource_buttons": 0,
-   "inventory_resources": 381
+   "inventory_resources": 379
   },
   {
    "slug": "power-bi",
@@ -881,22 +881,22 @@
    "repo_topics": 118,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 228,
+   "repo_resource_links": 227,
    "page_resource_buttons": 0,
-   "inventory_resources": 249
+   "inventory_resources": 248
   },
   {
    "slug": "product-manager",
    "page_fetched": true,
    "page_ai_course_titles_without_links": 10,
-   "page_partner_promo": true,
-   "page_topics": 172,
-   "repo_topics": 172,
+   "page_partner_promo": false,
+   "page_topics": 119,
+   "repo_topics": 119,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 523,
+   "repo_resource_links": 354,
    "page_resource_buttons": 0,
-   "inventory_resources": 524
+   "inventory_resources": 354
   },
   {
    "slug": "prompt-engineering",
@@ -904,12 +904,12 @@
    "page_ai_course_titles_without_links": 10,
    "page_partner_promo": false,
    "page_topics": 70,
-   "repo_topics": 82,
-   "topics_only_in_page": 7,
+   "repo_topics": 89,
+   "topics_only_in_page": 0,
    "topics_only_in_repo": 19,
-   "repo_resource_links": 281,
+   "repo_resource_links": 306,
    "page_resource_buttons": 0,
-   "inventory_resources": 281
+   "inventory_resources": 306
   },
   {
    "slug": "python",
@@ -946,9 +946,9 @@
    "repo_topics": 146,
    "topics_only_in_page": 1,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 304,
+   "repo_resource_links": 301,
    "page_resource_buttons": 0,
-   "inventory_resources": 328
+   "inventory_resources": 325
   },
   {
    "slug": "r",
@@ -985,9 +985,9 @@
    "repo_topics": 82,
    "topics_only_in_page": 1,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 230,
+   "repo_resource_links": 229,
    "page_resource_buttons": 0,
-   "inventory_resources": 232
+   "inventory_resources": 231
   },
   {
    "slug": "react-native",
@@ -1024,9 +1024,9 @@
    "repo_topics": 106,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 389,
+   "repo_resource_links": 387,
    "page_resource_buttons": 0,
-   "inventory_resources": 390
+   "inventory_resources": 388
   },
   {
    "slug": "ruby-on-rails",
@@ -1037,9 +1037,9 @@
    "repo_topics": 107,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 9,
-   "repo_resource_links": 329,
+   "repo_resource_links": 328,
    "page_resource_buttons": 0,
-   "inventory_resources": 358
+   "inventory_resources": 357
   },
   {
    "slug": "rust",
@@ -1050,9 +1050,9 @@
    "repo_topics": 122,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 348,
+   "repo_resource_links": 345,
    "page_resource_buttons": 0,
-   "inventory_resources": 349
+   "inventory_resources": 346
   },
   {
    "slug": "scala",
@@ -1063,9 +1063,9 @@
    "repo_topics": 165,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 375,
+   "repo_resource_links": 371,
    "page_resource_buttons": 1,
-   "inventory_resources": 399
+   "inventory_resources": 395
   },
   {
    "slug": "seo",
@@ -1076,9 +1076,9 @@
    "repo_topics": 216,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 346,
+   "repo_resource_links": 629,
    "page_resource_buttons": 0,
-   "inventory_resources": 457
+   "inventory_resources": 740
   },
   {
    "slug": "server-side-game-developer",
@@ -1115,9 +1115,9 @@
    "repo_topics": 112,
    "topics_only_in_page": 1,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 268,
+   "repo_resource_links": 261,
    "page_resource_buttons": 0,
-   "inventory_resources": 286
+   "inventory_resources": 279
   },
   {
    "slug": "software-design-architecture",
@@ -1128,9 +1128,9 @@
    "repo_topics": 94,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 140,
+   "repo_resource_links": 138,
    "page_resource_buttons": 1,
-   "inventory_resources": 161
+   "inventory_resources": 159
   },
   {
    "slug": "spring-boot",
@@ -1154,9 +1154,9 @@
    "repo_topics": 112,
    "topics_only_in_page": 1,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 163,
+   "repo_resource_links": 159,
    "page_resource_buttons": 0,
-   "inventory_resources": 177
+   "inventory_resources": 173
   },
   {
    "slug": "swift-ui",
@@ -1167,9 +1167,9 @@
    "repo_topics": 156,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 482,
+   "repo_resource_links": 480,
    "page_resource_buttons": 0,
-   "inventory_resources": 487
+   "inventory_resources": 485
   },
   {
    "slug": "system-design",
@@ -1180,9 +1180,9 @@
    "repo_topics": 147,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 214,
+   "repo_resource_links": 216,
    "page_resource_buttons": 0,
-   "inventory_resources": 226
+   "inventory_resources": 228
   },
   {
    "slug": "technical-writer",
@@ -1206,9 +1206,9 @@
    "repo_topics": 110,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 275,
+   "repo_resource_links": 273,
    "page_resource_buttons": 0,
-   "inventory_resources": 280
+   "inventory_resources": 278
   },
   {
    "slug": "typescript",
@@ -1245,9 +1245,9 @@
    "repo_topics": 53,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 35,
-   "repo_resource_links": 164,
+   "repo_resource_links": 163,
    "page_resource_buttons": 0,
-   "inventory_resources": 165
+   "inventory_resources": 164
   },
   {
    "slug": "vue",
@@ -1258,9 +1258,9 @@
    "repo_topics": 84,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 142,
+   "repo_resource_links": 141,
    "page_resource_buttons": 0,
-   "inventory_resources": 143
+   "inventory_resources": 142
   },
   {
    "slug": "wordpress",
@@ -1271,9 +1271,9 @@
    "repo_topics": 115,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 377,
+   "repo_resource_links": 374,
    "page_resource_buttons": 1,
-   "inventory_resources": 389
+   "inventory_resources": 386
   }
  ]
 }
