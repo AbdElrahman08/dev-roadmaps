@@ -23,7 +23,7 @@
 "sql"
 ]
 },
-"built_at": "2026-11-30T14:07:26Z",
+"built_at": "2026-12-07T13:48:50Z",
 "verified_on": "2026-11-05",
 "providers": {
 "Harvard CS50": {
@@ -4012,6 +4012,36 @@
 "cost": "open"
 },
 {
+"id": "laravel-laravel-bootcamp",
+"title": "Laravel starter kits",
+"provider": "Laravel",
+"url": "https://laravel.com/docs/starter-kits",
+"format": "Docs",
+"level": "Beginner",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-07T13:47:41Z"
+},
+"cost": "open"
+},
+{
+"id": "laravel-laravel-documentation",
+"title": "Laravel documentation",
+"provider": "Laravel",
+"url": "https://laravel.com/docs",
+"format": "Docs",
+"level": "Intermediate",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-07T13:47:39Z"
+},
+"cost": "open"
+},
+{
 "id": "pest-pest-documentation",
 "title": "Pest documentation",
 "provider": "Pest",
@@ -5130,6 +5160,21 @@
 "cost": "open"
 },
 {
+"id": "gnu-bash-reference-manual",
+"title": "Bash Reference Manual",
+"provider": "GNU",
+"url": "https://www.gnu.org/software/bash/manual/bash.html",
+"format": "Docs",
+"level": "Advanced",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-07T13:47:39Z"
+},
+"cost": "open"
+},
+{
 "id": "peter-learn-git-branching",
 "title": "Learn Git Branching",
 "provider": "Peter Cottle",
@@ -5831,6 +5876,21 @@
 "check": {
 "verdict": "ok",
 "checked_at": "2026-11-30T13:58:38Z"
+},
+"cost": "open"
+},
+{
+"id": "google-search-console-help",
+"title": "Search Console Help",
+"provider": "Google",
+"url": "https://support.google.com/webmasters/",
+"format": "Docs",
+"level": "Beginner",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-07T13:47:33Z"
 },
 "cost": "open"
 },
@@ -13388,7 +13448,10 @@
 "title_ar": "تعلّم Laravel",
 "why": "Build an app with the official bootcamp.",
 "why_ar": "ابنِ تطبيقًا مع المعسكر الرسمي.",
-"courses": [],
+"courses": [
+"laravel-laravel-bootcamp",
+"laravel-laravel-documentation"
+],
 "kind": "step",
 "level": "foundation"
 },
@@ -13447,7 +13510,7 @@
 "outcome_ar": "تستطيع بناء تطبيق Laravel كامل واختباره."
 },
 "tracks": [],
-"course_count": 9
+"course_count": 11
 },
 {
 "id": "django",
@@ -15516,7 +15579,9 @@
 "title_ar": "المرجع",
 "why": "The full manual.",
 "why_ar": "الدليل الكامل.",
-"courses": [],
+"courses": [
+"gnu-bash-reference-manual"
+],
 "kind": "step",
 "level": "advanced"
 },
@@ -15562,7 +15627,7 @@
 "outcome_ar": "تستطيع كتابة سكربتات آمنة التشغيل."
 },
 "tracks": [],
-"course_count": 10
+"course_count": 11
 },
 {
 "id": "git-github",
@@ -16746,7 +16811,9 @@
 "title_ar": "القياس",
 "why": "Search Console.",
 "why_ar": "Search Console.",
-"courses": [],
+"courses": [
+"google-search-console-help"
+],
 "kind": "step",
 "level": "foundation"
 },
@@ -16794,7 +16861,7 @@
 "outcome_ar": "تستطيع تدقيق ظهور موقع في البحث وتحسينه."
 },
 "tracks": [],
-"course_count": 9
+"course_count": 10
 },
 {
 "id": "claude-code",
@@ -17206,30 +17273,6 @@
 "title": "Building REST services with Spring",
 "url": "https://spring.io/guides/tutorials/rest",
 "reason": "broken"
-},
-{
-"id": "laravel-laravel-bootcamp",
-"title": "Laravel starter kits",
-"url": "https://laravel.com/docs/starter-kits",
-"reason": "blocked"
-},
-{
-"id": "laravel-laravel-documentation",
-"title": "Laravel documentation",
-"url": "https://laravel.com/docs",
-"reason": "blocked"
-},
-{
-"id": "gnu-bash-reference-manual",
-"title": "Bash Reference Manual",
-"url": "https://www.gnu.org/software/bash/manual/bash.html",
-"reason": "error"
-},
-{
-"id": "google-search-console-help",
-"title": "Search Console Help",
-"url": "https://support.google.com/webmasters/",
-"reason": "blocked"
 }
 ]
 }

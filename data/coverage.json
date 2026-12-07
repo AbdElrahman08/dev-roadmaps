@@ -1,5 +1,5 @@
 {
- "repo_commit": "da4bd157ba35bd0c4b9d59bfe1e0062e6f4e46bb",
+ "repo_commit": "2b4c613df666c96b51b25fcc9512de3f76636043",
  "roadmaps": [
   {
    "slug": "ai-agents",
@@ -32,13 +32,13 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 10,
    "page_partner_promo": false,
-   "page_topics": 191,
+   "page_topics": 193,
    "repo_topics": 192,
-   "topics_only_in_page": 0,
+   "topics_only_in_page": 2,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 489,
+   "repo_resource_links": 490,
    "page_resource_buttons": 1,
-   "inventory_resources": 499
+   "inventory_resources": 500
   },
   {
    "slug": "ai-product-builder",
@@ -201,13 +201,13 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 139,
-   "repo_topics": 149,
-   "topics_only_in_page": 1,
+   "page_topics": 140,
+   "repo_topics": 151,
+   "topics_only_in_page": 0,
    "topics_only_in_repo": 11,
-   "repo_resource_links": 451,
+   "repo_resource_links": 459,
    "page_resource_buttons": 0,
-   "inventory_resources": 455
+   "inventory_resources": 463
   },
   {
    "slug": "cloud-computing",
@@ -301,19 +301,6 @@
    "inventory_resources": 240
   },
   {
-   "slug": "cursor",
-   "page_fetched": true,
-   "page_ai_course_titles_without_links": 0,
-   "page_partner_promo": false,
-   "page_topics": 124,
-   "repo_topics": 124,
-   "topics_only_in_page": 1,
-   "topics_only_in_repo": 1,
-   "repo_resource_links": 298,
-   "page_resource_buttons": 0,
-   "inventory_resources": 298
-  },
-  {
    "slug": "cyber-security",
    "page_fetched": true,
    "page_ai_course_titles_without_links": 10,
@@ -322,9 +309,9 @@
    "repo_topics": 301,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 677,
+   "repo_resource_links": 679,
    "page_resource_buttons": 0,
-   "inventory_resources": 687
+   "inventory_resources": 689
   },
   {
    "slug": "data-analyst",
@@ -504,9 +491,9 @@
    "repo_topics": 97,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 3,
-   "repo_resource_links": 312,
+   "repo_resource_links": 313,
    "page_resource_buttons": 0,
-   "inventory_resources": 316
+   "inventory_resources": 317
   },
   {
    "slug": "frontend",
@@ -613,6 +600,19 @@
    "inventory_resources": 84
   },
   {
+   "slug": "grok-build",
+   "page_fetched": true,
+   "page_ai_course_titles_without_links": 0,
+   "page_partner_promo": false,
+   "page_topics": 130,
+   "repo_topics": 142,
+   "topics_only_in_page": 2,
+   "topics_only_in_repo": 14,
+   "repo_resource_links": 311,
+   "page_resource_buttons": 0,
+   "inventory_resources": 311
+  },
+  {
    "slug": "html",
    "page_fetched": true,
    "page_ai_course_titles_without_links": 10,
@@ -634,9 +634,9 @@
    "repo_topics": 142,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 471,
+   "repo_resource_links": 473,
    "page_resource_buttons": 0,
-   "inventory_resources": 477
+   "inventory_resources": 479
   },
   {
    "slug": "ios",
@@ -673,9 +673,9 @@
    "repo_topics": 126,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 250,
+   "repo_resource_links": 251,
    "page_resource_buttons": 0,
-   "inventory_resources": 257
+   "inventory_resources": 258
   },
   {
    "slug": "kotlin",
@@ -907,9 +907,9 @@
    "repo_topics": 89,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 19,
-   "repo_resource_links": 306,
+   "repo_resource_links": 307,
    "page_resource_buttons": 0,
-   "inventory_resources": 306
+   "inventory_resources": 307
   },
   {
    "slug": "python",
@@ -1180,9 +1180,9 @@
    "repo_topics": 147,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 216,
+   "repo_resource_links": 217,
    "page_resource_buttons": 0,
-   "inventory_resources": 228
+   "inventory_resources": 229
   },
   {
    "slug": "technical-writer",

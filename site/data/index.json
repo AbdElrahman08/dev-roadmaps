@@ -1,5 +1,5 @@
 {
- "repo_commit": "da4bd157ba35bd0c4b9d59bfe1e0062e6f4e46bb",
+ "repo_commit": "2b4c613df666c96b51b25fcc9512de3f76636043",
  "roadmaps": [
   {
    "slug": "ai-agents",
@@ -9,18 +9,18 @@
    "topics": 102,
    "counts": {
     "resources": 287,
-    "shown": 234,
-    "removed": 53,
+    "shown": 239,
+    "removed": 48,
     "added": 2,
     "verified_free": 8,
     "uncertain": 0,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 278,
-    "link_ok": 239,
+    "link_ok": 245,
     "link_bad": 0,
-    "link_unchecked": 48,
-    "topics_without_verified_link": 1
+    "link_unchecked": 42,
+    "topics_without_verified_link": 0
    }
   },
   {
@@ -48,23 +48,23 @@
   {
    "slug": "ai-engineer",
    "title": "AI Engineer",
-   "page_updatedAt": "2026-11-21T16:22:19.567Z",
+   "page_updatedAt": "2026-11-30T19:06:48.145Z",
    "page_fetched": true,
-   "topics": 192,
+   "topics": 194,
    "counts": {
-    "resources": 499,
-    "shown": 400,
-    "removed": 99,
+    "resources": 500,
+    "shown": 407,
+    "removed": 93,
     "added": 9,
     "verified_free": 24,
     "uncertain": 2,
     "replaced": 1,
     "needs_review": 1,
-    "not_reviewed": 471,
-    "link_ok": 415,
+    "not_reviewed": 472,
+    "link_ok": 424,
     "link_bad": 4,
-    "link_unchecked": 80,
-    "topics_without_verified_link": 1
+    "link_unchecked": 72,
+    "topics_without_verified_link": 3
    }
   },
   {
@@ -75,17 +75,17 @@
    "topics": 54,
    "counts": {
     "resources": 139,
-    "shown": 103,
-    "removed": 36,
+    "shown": 104,
+    "removed": 35,
     "added": 10,
     "verified_free": 12,
     "uncertain": 3,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 124,
-    "link_ok": 123,
+    "link_ok": 124,
     "link_bad": 1,
-    "link_unchecked": 15,
+    "link_unchecked": 14,
     "topics_without_verified_link": 3
    }
   },
@@ -97,17 +97,17 @@
    "topics": 64,
    "counts": {
     "resources": 196,
-    "shown": 157,
-    "removed": 39,
+    "shown": 159,
+    "removed": 37,
     "added": 0,
     "verified_free": 6,
     "uncertain": 0,
     "replaced": 5,
     "needs_review": 0,
     "not_reviewed": 185,
-    "link_ok": 159,
+    "link_ok": 161,
     "link_bad": 8,
-    "link_unchecked": 29,
+    "link_unchecked": 27,
     "topics_without_verified_link": 0
    }
   },
@@ -128,8 +128,8 @@
     "needs_review": 0,
     "not_reviewed": 202,
     "link_ok": 186,
-    "link_bad": 2,
-    "link_unchecked": 20,
+    "link_bad": 3,
+    "link_unchecked": 19,
     "topics_without_verified_link": 0
    }
   },
@@ -163,17 +163,17 @@
    "topics": 97,
    "counts": {
     "resources": 257,
-    "shown": 221,
-    "removed": 36,
+    "shown": 225,
+    "removed": 32,
     "added": 2,
     "verified_free": 2,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 254,
-    "link_ok": 233,
-    "link_bad": 1,
-    "link_unchecked": 23,
+    "link_ok": 237,
+    "link_bad": 2,
+    "link_unchecked": 18,
     "topics_without_verified_link": 0
    }
   },
@@ -185,17 +185,17 @@
    "topics": 146,
    "counts": {
     "resources": 368,
-    "shown": 304,
-    "removed": 64,
+    "shown": 306,
+    "removed": 62,
     "added": 16,
     "verified_free": 17,
     "uncertain": 3,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 348,
-    "link_ok": 319,
+    "link_ok": 321,
     "link_bad": 8,
-    "link_unchecked": 41,
+    "link_unchecked": 39,
     "topics_without_verified_link": 1
    }
   },
@@ -229,17 +229,17 @@
    "topics": 156,
    "counts": {
     "resources": 528,
-    "shown": 431,
-    "removed": 97,
+    "shown": 440,
+    "removed": 88,
     "added": 2,
     "verified_free": 20,
     "uncertain": 2,
     "replaced": 3,
     "needs_review": 0,
     "not_reviewed": 503,
-    "link_ok": 478,
+    "link_ok": 488,
     "link_bad": 7,
-    "link_unchecked": 43,
+    "link_unchecked": 33,
     "topics_without_verified_link": 0
    }
   },
@@ -251,17 +251,17 @@
    "topics": 26,
    "counts": {
     "resources": 109,
-    "shown": 78,
-    "removed": 31,
+    "shown": 80,
+    "removed": 29,
     "added": 2,
     "verified_free": 4,
     "uncertain": 0,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 104,
-    "link_ok": 96,
+    "link_ok": 98,
     "link_bad": 3,
-    "link_unchecked": 10,
+    "link_unchecked": 8,
     "topics_without_verified_link": 0
    }
   },
@@ -282,8 +282,8 @@
     "needs_review": 0,
     "not_reviewed": 260,
     "link_ok": 300,
-    "link_bad": 5,
-    "link_unchecked": 39,
+    "link_bad": 19,
+    "link_unchecked": 25,
     "topics_without_verified_link": 7
    }
   },
@@ -295,17 +295,17 @@
    "topics": 127,
    "counts": {
     "resources": 393,
-    "shown": 306,
-    "removed": 87,
+    "shown": 309,
+    "removed": 84,
     "added": 2,
     "verified_free": 27,
     "uncertain": 1,
     "replaced": 2,
     "needs_review": 0,
     "not_reviewed": 363,
-    "link_ok": 291,
-    "link_bad": 6,
-    "link_unchecked": 96,
+    "link_ok": 294,
+    "link_bad": 20,
+    "link_unchecked": 79,
     "topics_without_verified_link": 3
    }
   },
@@ -317,40 +317,40 @@
    "topics": 145,
    "counts": {
     "resources": 349,
-    "shown": 268,
-    "removed": 81,
+    "shown": 270,
+    "removed": 79,
     "added": 13,
     "verified_free": 16,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 333,
-    "link_ok": 270,
-    "link_bad": 5,
+    "link_ok": 272,
+    "link_bad": 3,
     "link_unchecked": 74,
-    "topics_without_verified_link": 7
+    "topics_without_verified_link": 6
    }
   },
   {
    "slug": "claude-code",
    "title": "Claude Code",
-   "page_updatedAt": "2026-11-23T15:30:24.899Z",
+   "page_updatedAt": "2026-11-30T18:33:23.900Z",
    "page_fetched": true,
-   "topics": 150,
+   "topics": 151,
    "counts": {
-    "resources": 455,
-    "shown": 421,
-    "removed": 34,
+    "resources": 463,
+    "shown": 434,
+    "removed": 29,
     "added": 4,
     "verified_free": 14,
     "uncertain": 0,
     "replaced": 3,
     "needs_review": 0,
-    "not_reviewed": 438,
-    "link_ok": 431,
+    "not_reviewed": 446,
+    "link_ok": 441,
     "link_bad": 0,
-    "link_unchecked": 24,
-    "topics_without_verified_link": 1
+    "link_unchecked": 22,
+    "topics_without_verified_link": 0
    }
   },
   {
@@ -383,16 +383,16 @@
    "topics": 98,
    "counts": {
     "resources": 210,
-    "shown": 191,
-    "removed": 19,
+    "shown": 192,
+    "removed": 18,
     "added": 1,
     "verified_free": 1,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 208,
-    "link_ok": 198,
-    "link_bad": 1,
+    "link_ok": 199,
+    "link_bad": 0,
     "link_unchecked": 11,
     "topics_without_verified_link": 2
    }
@@ -449,17 +449,17 @@
    "topics": 189,
    "counts": {
     "resources": 481,
-    "shown": 390,
-    "removed": 91,
+    "shown": 393,
+    "removed": 88,
     "added": 8,
     "verified_free": 13,
     "uncertain": 1,
     "replaced": 9,
     "needs_review": 0,
     "not_reviewed": 458,
-    "link_ok": 409,
-    "link_bad": 8,
-    "link_unchecked": 64,
+    "link_ok": 412,
+    "link_bad": 9,
+    "link_unchecked": 60,
     "topics_without_verified_link": 8
    }
   },
@@ -471,16 +471,16 @@
    "topics": 129,
    "counts": {
     "resources": 238,
-    "shown": 153,
-    "removed": 85,
+    "shown": 154,
+    "removed": 84,
     "added": 55,
     "verified_free": 56,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 181,
-    "link_ok": 157,
-    "link_bad": 3,
+    "link_ok": 158,
+    "link_bad": 2,
     "link_unchecked": 78,
     "topics_without_verified_link": 11
    }
@@ -502,31 +502,9 @@
     "needs_review": 0,
     "not_reviewed": 229,
     "link_ok": 220,
-    "link_bad": 3,
-    "link_unchecked": 17,
+    "link_bad": 4,
+    "link_unchecked": 16,
     "topics_without_verified_link": 0
-   }
-  },
-  {
-   "slug": "cursor",
-   "title": "Cursor",
-   "page_updatedAt": "2026-11-23T16:10:34.091Z",
-   "page_fetched": true,
-   "topics": 125,
-   "counts": {
-    "resources": 298,
-    "shown": 277,
-    "removed": 21,
-    "added": 0,
-    "verified_free": 0,
-    "uncertain": 1,
-    "replaced": 0,
-    "needs_review": 0,
-    "not_reviewed": 297,
-    "link_ok": 282,
-    "link_bad": 9,
-    "link_unchecked": 7,
-    "topics_without_verified_link": 2
    }
   },
   {
@@ -536,18 +514,18 @@
    "page_fetched": true,
    "topics": 301,
    "counts": {
-    "resources": 687,
-    "shown": 580,
-    "removed": 107,
+    "resources": 689,
+    "shown": 589,
+    "removed": 100,
     "added": 10,
     "verified_free": 29,
     "uncertain": 4,
     "replaced": 0,
     "needs_review": 1,
-    "not_reviewed": 653,
-    "link_ok": 599,
-    "link_bad": 15,
-    "link_unchecked": 73,
+    "not_reviewed": 655,
+    "link_ok": 608,
+    "link_bad": 16,
+    "link_unchecked": 65,
     "topics_without_verified_link": 3
    }
   },
@@ -559,18 +537,18 @@
    "topics": 102,
    "counts": {
     "resources": 206,
-    "shown": 160,
-    "removed": 46,
+    "shown": 164,
+    "removed": 42,
     "added": 10,
     "verified_free": 11,
     "uncertain": 1,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 193,
-    "link_ok": 179,
-    "link_bad": 4,
-    "link_unchecked": 23,
-    "topics_without_verified_link": 3
+    "link_ok": 184,
+    "link_bad": 17,
+    "link_unchecked": 5,
+    "topics_without_verified_link": 2
    }
   },
   {
@@ -581,17 +559,17 @@
    "topics": 187,
    "counts": {
     "resources": 424,
-    "shown": 365,
-    "removed": 59,
+    "shown": 370,
+    "removed": 54,
     "added": 32,
     "verified_free": 38,
     "uncertain": 7,
     "replaced": 5,
     "needs_review": 0,
     "not_reviewed": 374,
-    "link_ok": 393,
+    "link_ok": 398,
     "link_bad": 2,
-    "link_unchecked": 29,
+    "link_unchecked": 24,
     "topics_without_verified_link": 4
    }
   },
@@ -603,17 +581,17 @@
    "topics": 107,
    "counts": {
     "resources": 209,
-    "shown": 174,
-    "removed": 35,
+    "shown": 179,
+    "removed": 30,
     "added": 60,
     "verified_free": 62,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 147,
-    "link_ok": 189,
+    "link_ok": 194,
     "link_bad": 2,
-    "link_unchecked": 18,
+    "link_unchecked": 13,
     "topics_without_verified_link": 5
    }
   },
@@ -647,17 +625,17 @@
    "topics": 140,
    "counts": {
     "resources": 419,
-    "shown": 353,
-    "removed": 66,
+    "shown": 366,
+    "removed": 53,
     "added": 1,
     "verified_free": 15,
     "uncertain": 2,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 402,
-    "link_ok": 379,
-    "link_bad": 3,
-    "link_unchecked": 37,
+    "link_ok": 392,
+    "link_bad": 2,
+    "link_unchecked": 25,
     "topics_without_verified_link": 1
    }
   },
@@ -669,17 +647,17 @@
    "topics": 13,
    "counts": {
     "resources": 65,
-    "shown": 48,
-    "removed": 17,
+    "shown": 50,
+    "removed": 15,
     "added": 1,
     "verified_free": 4,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 60,
-    "link_ok": 57,
+    "link_ok": 59,
     "link_bad": 0,
-    "link_unchecked": 8,
+    "link_unchecked": 6,
     "topics_without_verified_link": 0
    }
   },
@@ -691,18 +669,18 @@
    "topics": 143,
    "counts": {
     "resources": 212,
-    "shown": 187,
-    "removed": 25,
+    "shown": 190,
+    "removed": 22,
     "added": 83,
     "verified_free": 84,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 128,
-    "link_ok": 190,
-    "link_bad": 8,
-    "link_unchecked": 14,
-    "topics_without_verified_link": 12
+    "link_ok": 193,
+    "link_bad": 9,
+    "link_unchecked": 10,
+    "topics_without_verified_link": 11
    }
   },
   {
@@ -713,17 +691,17 @@
    "topics": 94,
    "counts": {
     "resources": 315,
-    "shown": 268,
-    "removed": 47,
+    "shown": 274,
+    "removed": 41,
     "added": 14,
     "verified_free": 16,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 298,
-    "link_ok": 286,
-    "link_bad": 2,
-    "link_unchecked": 27,
+    "link_ok": 292,
+    "link_bad": 1,
+    "link_unchecked": 22,
     "topics_without_verified_link": 0
    }
   },
@@ -779,17 +757,17 @@
    "topics": 113,
    "counts": {
     "resources": 428,
-    "shown": 382,
-    "removed": 46,
+    "shown": 383,
+    "removed": 45,
     "added": 2,
     "verified_free": 2,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 426,
-    "link_ok": 386,
+    "link_ok": 387,
     "link_bad": 5,
-    "link_unchecked": 37,
+    "link_unchecked": 36,
     "topics_without_verified_link": 0
    }
   },
@@ -844,18 +822,18 @@
    "page_fetched": true,
    "topics": 97,
    "counts": {
-    "resources": 316,
-    "shown": 233,
-    "removed": 83,
+    "resources": 317,
+    "shown": 236,
+    "removed": 81,
     "added": 4,
     "verified_free": 11,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
-    "not_reviewed": 304,
-    "link_ok": 285,
+    "not_reviewed": 305,
+    "link_ok": 288,
     "link_bad": 4,
-    "link_unchecked": 27,
+    "link_unchecked": 25,
     "topics_without_verified_link": 1
    }
   },
@@ -867,17 +845,17 @@
    "topics": 120,
    "counts": {
     "resources": 397,
-    "shown": 314,
-    "removed": 83,
+    "shown": 331,
+    "removed": 66,
     "added": 1,
     "verified_free": 19,
     "uncertain": 0,
     "replaced": 2,
     "needs_review": 0,
     "not_reviewed": 376,
-    "link_ok": 352,
+    "link_ok": 369,
     "link_bad": 3,
-    "link_unchecked": 42,
+    "link_unchecked": 25,
     "topics_without_verified_link": 0
    }
   },
@@ -911,17 +889,17 @@
    "topics": 37,
    "counts": {
     "resources": 101,
-    "shown": 86,
-    "removed": 15,
+    "shown": 87,
+    "removed": 14,
     "added": 12,
     "verified_free": 16,
     "uncertain": 0,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 84,
-    "link_ok": 99,
+    "link_ok": 100,
     "link_bad": 1,
-    "link_unchecked": 1,
+    "link_unchecked": 0,
     "topics_without_verified_link": 0
    }
   },
@@ -933,18 +911,18 @@
    "topics": 145,
    "counts": {
     "resources": 275,
-    "shown": 210,
-    "removed": 65,
+    "shown": 211,
+    "removed": 64,
     "added": 16,
     "verified_free": 17,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 257,
-    "link_ok": 219,
-    "link_bad": 8,
+    "link_ok": 220,
+    "link_bad": 7,
     "link_unchecked": 48,
-    "topics_without_verified_link": 8
+    "topics_without_verified_link": 7
    }
   },
   {
@@ -999,18 +977,18 @@
    "topics": 172,
    "counts": {
     "resources": 473,
-    "shown": 340,
-    "removed": 133,
+    "shown": 342,
+    "removed": 131,
     "added": 2,
     "verified_free": 2,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 471,
-    "link_ok": 340,
+    "link_ok": 342,
     "link_bad": 11,
-    "link_unchecked": 122,
-    "topics_without_verified_link": 5
+    "link_unchecked": 120,
+    "topics_without_verified_link": 4
    }
   },
   {
@@ -1036,6 +1014,28 @@
    }
   },
   {
+   "slug": "grok-build",
+   "title": "Grok Build",
+   "page_updatedAt": "2026-12-03T15:56:15.835Z",
+   "page_fetched": true,
+   "topics": 144,
+   "counts": {
+    "resources": 311,
+    "shown": 291,
+    "removed": 20,
+    "added": 0,
+    "verified_free": 0,
+    "uncertain": 0,
+    "replaced": 0,
+    "needs_review": 0,
+    "not_reviewed": 311,
+    "link_ok": 294,
+    "link_bad": 10,
+    "link_unchecked": 7,
+    "topics_without_verified_link": 3
+   }
+  },
+  {
    "slug": "html",
    "title": "HTML",
    "page_updatedAt": "2026-11-20T17:24:01.095Z",
@@ -1043,17 +1043,17 @@
    "topics": 88,
    "counts": {
     "resources": 186,
-    "shown": 161,
-    "removed": 25,
+    "shown": 162,
+    "removed": 24,
     "added": 0,
     "verified_free": 1,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 185,
-    "link_ok": 168,
+    "link_ok": 169,
     "link_bad": 2,
-    "link_unchecked": 16,
+    "link_unchecked": 15,
     "topics_without_verified_link": 2
    }
   },
@@ -1064,16 +1064,16 @@
    "page_fetched": true,
    "topics": 142,
    "counts": {
-    "resources": 477,
-    "shown": 439,
+    "resources": 479,
+    "shown": 441,
     "removed": 38,
     "added": 6,
     "verified_free": 9,
     "uncertain": 4,
     "replaced": 0,
     "needs_review": 0,
-    "not_reviewed": 464,
-    "link_ok": 443,
+    "not_reviewed": 466,
+    "link_ok": 445,
     "link_bad": 6,
     "link_unchecked": 28,
     "topics_without_verified_link": 0
@@ -1087,17 +1087,17 @@
    "topics": 171,
    "counts": {
     "resources": 404,
-    "shown": 330,
-    "removed": 74,
+    "shown": 332,
+    "removed": 72,
     "added": 27,
     "verified_free": 40,
     "uncertain": 2,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 362,
-    "link_ok": 345,
+    "link_ok": 347,
     "link_bad": 10,
-    "link_unchecked": 49,
+    "link_unchecked": 47,
     "topics_without_verified_link": 2
    }
   },
@@ -1109,17 +1109,17 @@
    "topics": 88,
    "counts": {
     "resources": 187,
-    "shown": 124,
-    "removed": 63,
+    "shown": 125,
+    "removed": 62,
     "added": 6,
     "verified_free": 6,
     "uncertain": 1,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 179,
-    "link_ok": 126,
+    "link_ok": 127,
     "link_bad": 46,
-    "link_unchecked": 15,
+    "link_unchecked": 14,
     "topics_without_verified_link": 20
    }
   },
@@ -1130,16 +1130,16 @@
    "page_fetched": true,
    "topics": 126,
    "counts": {
-    "resources": 257,
-    "shown": 240,
+    "resources": 258,
+    "shown": 241,
     "removed": 17,
     "added": 7,
     "verified_free": 7,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
-    "not_reviewed": 250,
-    "link_ok": 243,
+    "not_reviewed": 251,
+    "link_ok": 244,
     "link_bad": 0,
     "link_unchecked": 14,
     "topics_without_verified_link": 1
@@ -1175,18 +1175,18 @@
    "topics": 68,
    "counts": {
     "resources": 195,
-    "shown": 149,
-    "removed": 46,
+    "shown": 188,
+    "removed": 7,
     "added": 1,
     "verified_free": 1,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 193,
-    "link_ok": 150,
+    "link_ok": 189,
     "link_bad": 3,
-    "link_unchecked": 42,
-    "topics_without_verified_link": 1
+    "link_unchecked": 3,
+    "topics_without_verified_link": 0
    }
   },
   {
@@ -1197,18 +1197,18 @@
    "topics": 104,
    "counts": {
     "resources": 394,
-    "shown": 313,
-    "removed": 81,
+    "shown": 356,
+    "removed": 38,
     "added": 10,
     "verified_free": 11,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 383,
-    "link_ok": 312,
-    "link_bad": 4,
-    "link_unchecked": 78,
-    "topics_without_verified_link": 9
+    "link_ok": 356,
+    "link_bad": 3,
+    "link_unchecked": 35,
+    "topics_without_verified_link": 0
    }
   },
   {
@@ -1241,18 +1241,18 @@
    "topics": 102,
    "counts": {
     "resources": 294,
-    "shown": 199,
-    "removed": 95,
+    "shown": 204,
+    "removed": 90,
     "added": 1,
     "verified_free": 8,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 286,
-    "link_ok": 202,
-    "link_bad": 6,
-    "link_unchecked": 86,
-    "topics_without_verified_link": 7
+    "link_ok": 207,
+    "link_bad": 3,
+    "link_unchecked": 84,
+    "topics_without_verified_link": 6
    }
   },
   {
@@ -1263,17 +1263,17 @@
    "topics": 150,
    "counts": {
     "resources": 355,
-    "shown": 282,
-    "removed": 73,
+    "shown": 283,
+    "removed": 72,
     "added": 22,
     "verified_free": 32,
     "uncertain": 0,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 322,
-    "link_ok": 284,
-    "link_bad": 6,
-    "link_unchecked": 65,
+    "link_ok": 285,
+    "link_bad": 9,
+    "link_unchecked": 61,
     "topics_without_verified_link": 3
    }
   },
@@ -1285,17 +1285,17 @@
    "topics": 63,
    "counts": {
     "resources": 268,
-    "shown": 184,
-    "removed": 84,
+    "shown": 189,
+    "removed": 79,
     "added": 1,
     "verified_free": 8,
     "uncertain": 1,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 258,
-    "link_ok": 205,
-    "link_bad": 5,
-    "link_unchecked": 58,
+    "link_ok": 211,
+    "link_bad": 3,
+    "link_unchecked": 54,
     "topics_without_verified_link": 0
    }
   },
@@ -1329,17 +1329,17 @@
    "topics": 197,
    "counts": {
     "resources": 463,
-    "shown": 386,
-    "removed": 77,
+    "shown": 389,
+    "removed": 74,
     "added": 9,
     "verified_free": 13,
     "uncertain": 3,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 447,
-    "link_ok": 404,
+    "link_ok": 407,
     "link_bad": 6,
-    "link_unchecked": 53,
+    "link_unchecked": 50,
     "topics_without_verified_link": 1
    }
   },
@@ -1373,18 +1373,18 @@
    "topics": 113,
    "counts": {
     "resources": 262,
-    "shown": 234,
-    "removed": 28,
+    "shown": 235,
+    "removed": 27,
     "added": 9,
     "verified_free": 9,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 253,
-    "link_ok": 234,
-    "link_bad": 2,
+    "link_ok": 235,
+    "link_bad": 1,
     "link_unchecked": 26,
-    "topics_without_verified_link": 2
+    "topics_without_verified_link": 1
    }
   },
   {
@@ -1439,18 +1439,18 @@
    "topics": 170,
    "counts": {
     "resources": 379,
-    "shown": 343,
-    "removed": 36,
+    "shown": 344,
+    "removed": 35,
     "added": 10,
     "verified_free": 12,
     "uncertain": 0,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 366,
-    "link_ok": 349,
-    "link_bad": 4,
+    "link_ok": 350,
+    "link_bad": 3,
     "link_unchecked": 26,
-    "topics_without_verified_link": 4
+    "topics_without_verified_link": 3
    }
   },
   {
@@ -1492,8 +1492,8 @@
     "needs_review": 0,
     "not_reviewed": 226,
     "link_ok": 219,
-    "link_bad": 4,
-    "link_unchecked": 25,
+    "link_bad": 5,
+    "link_unchecked": 24,
     "topics_without_verified_link": 2
    }
   },
@@ -1526,18 +1526,18 @@
    "page_fetched": true,
    "topics": 89,
    "counts": {
-    "resources": 306,
-    "shown": 265,
-    "removed": 41,
+    "resources": 307,
+    "shown": 268,
+    "removed": 39,
     "added": 0,
     "verified_free": 2,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 4,
-    "not_reviewed": 300,
-    "link_ok": 274,
+    "not_reviewed": 301,
+    "link_ok": 277,
     "link_bad": 1,
-    "link_unchecked": 31,
+    "link_unchecked": 29,
     "topics_without_verified_link": 0
    }
   },
@@ -1549,18 +1549,18 @@
    "topics": 87,
    "counts": {
     "resources": 246,
-    "shown": 147,
-    "removed": 99,
+    "shown": 151,
+    "removed": 95,
     "added": 0,
     "verified_free": 1,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 245,
-    "link_ok": 203,
+    "link_ok": 207,
     "link_bad": 1,
-    "link_unchecked": 42,
-    "topics_without_verified_link": 7
+    "link_unchecked": 38,
+    "topics_without_verified_link": 6
    }
   },
   {
@@ -1593,17 +1593,17 @@
    "topics": 147,
    "counts": {
     "resources": 325,
-    "shown": 288,
-    "removed": 37,
+    "shown": 291,
+    "removed": 34,
     "added": 24,
     "verified_free": 26,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 298,
-    "link_ok": 297,
-    "link_bad": 9,
-    "link_unchecked": 19,
+    "link_ok": 300,
+    "link_bad": 7,
+    "link_unchecked": 18,
     "topics_without_verified_link": 3
    }
   },
@@ -1703,16 +1703,16 @@
    "topics": 162,
    "counts": {
     "resources": 257,
-    "shown": 248,
-    "removed": 9,
+    "shown": 249,
+    "removed": 8,
     "added": 19,
     "verified_free": 19,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 238,
-    "link_ok": 249,
-    "link_bad": 3,
+    "link_ok": 250,
+    "link_bad": 2,
     "link_unchecked": 5,
     "topics_without_verified_link": 0
    }
@@ -1764,21 +1764,21 @@
   {
    "slug": "rust",
    "title": "Rust Developer",
-   "page_updatedAt": "2026-11-20T17:28:00.819Z",
+   "page_updatedAt": "2026-12-04T17:39:51.400Z",
    "page_fetched": true,
    "topics": 122,
    "counts": {
     "resources": 346,
-    "shown": 287,
-    "removed": 59,
+    "shown": 288,
+    "removed": 58,
     "added": 1,
     "verified_free": 1,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 345,
-    "link_ok": 287,
-    "link_bad": 5,
+    "link_ok": 288,
+    "link_bad": 4,
     "link_unchecked": 54,
     "topics_without_verified_link": 0
    }
@@ -1791,16 +1791,16 @@
    "topics": 166,
    "counts": {
     "resources": 395,
-    "shown": 340,
-    "removed": 55,
+    "shown": 341,
+    "removed": 54,
     "added": 23,
     "verified_free": 24,
     "uncertain": 11,
     "replaced": 2,
     "needs_review": 0,
     "not_reviewed": 358,
-    "link_ok": 347,
-    "link_bad": 6,
+    "link_ok": 348,
+    "link_bad": 5,
     "link_unchecked": 42,
     "topics_without_verified_link": 2
    }
@@ -1813,18 +1813,18 @@
    "topics": 216,
    "counts": {
     "resources": 740,
-    "shown": 644,
-    "removed": 96,
+    "shown": 700,
+    "removed": 40,
     "added": 111,
     "verified_free": 113,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 3,
     "not_reviewed": 624,
-    "link_ok": 653,
-    "link_bad": 8,
-    "link_unchecked": 79,
-    "topics_without_verified_link": 1
+    "link_ok": 709,
+    "link_bad": 4,
+    "link_unchecked": 27,
+    "topics_without_verified_link": 0
    }
   },
   {
@@ -1835,17 +1835,17 @@
    "topics": 157,
    "counts": {
     "resources": 481,
-    "shown": 431,
-    "removed": 50,
+    "shown": 438,
+    "removed": 43,
     "added": 1,
     "verified_free": 3,
     "uncertain": 0,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 477,
-    "link_ok": 432,
-    "link_bad": 4,
-    "link_unchecked": 45,
+    "link_ok": 439,
+    "link_bad": 2,
+    "link_unchecked": 40,
     "topics_without_verified_link": 0
    }
   },
@@ -1857,18 +1857,18 @@
    "topics": 174,
    "counts": {
     "resources": 465,
-    "shown": 337,
-    "removed": 128,
+    "shown": 358,
+    "removed": 107,
     "added": 11,
     "verified_free": 19,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 445,
-    "link_ok": 337,
-    "link_bad": 21,
-    "link_unchecked": 107,
-    "topics_without_verified_link": 12
+    "link_ok": 358,
+    "link_bad": 1,
+    "link_unchecked": 106,
+    "topics_without_verified_link": 2
    }
   },
   {
@@ -1879,18 +1879,18 @@
    "topics": 113,
    "counts": {
     "resources": 279,
-    "shown": 225,
-    "removed": 54,
+    "shown": 231,
+    "removed": 48,
     "added": 18,
     "verified_free": 19,
     "uncertain": 1,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 258,
-    "link_ok": 242,
+    "link_ok": 248,
     "link_bad": 6,
-    "link_unchecked": 31,
-    "topics_without_verified_link": 2
+    "link_unchecked": 25,
+    "topics_without_verified_link": 1
    }
   },
   {
@@ -1901,17 +1901,17 @@
    "topics": 94,
    "counts": {
     "resources": 159,
-    "shown": 133,
-    "removed": 26,
+    "shown": 134,
+    "removed": 25,
     "added": 20,
     "verified_free": 20,
     "uncertain": 1,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 138,
-    "link_ok": 133,
+    "link_ok": 134,
     "link_bad": 3,
-    "link_unchecked": 23,
+    "link_unchecked": 22,
     "topics_without_verified_link": 1
    }
   },
@@ -1923,16 +1923,16 @@
    "topics": 46,
    "counts": {
     "resources": 115,
-    "shown": 103,
-    "removed": 12,
+    "shown": 104,
+    "removed": 11,
     "added": 1,
     "verified_free": 1,
     "uncertain": 2,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 112,
-    "link_ok": 106,
-    "link_bad": 1,
+    "link_ok": 107,
+    "link_bad": 0,
     "link_unchecked": 8,
     "topics_without_verified_link": 0
    }
@@ -1988,16 +1988,16 @@
    "page_fetched": true,
    "topics": 147,
    "counts": {
-    "resources": 228,
-    "shown": 194,
+    "resources": 229,
+    "shown": 195,
     "removed": 34,
     "added": 12,
     "verified_free": 12,
     "uncertain": 3,
     "replaced": 0,
     "needs_review": 0,
-    "not_reviewed": 213,
-    "link_ok": 197,
+    "not_reviewed": 214,
+    "link_ok": 198,
     "link_bad": 2,
     "link_unchecked": 29,
     "topics_without_verified_link": 0
@@ -2033,18 +2033,18 @@
    "topics": 110,
    "counts": {
     "resources": 278,
-    "shown": 258,
-    "removed": 20,
+    "shown": 261,
+    "removed": 17,
     "added": 5,
     "verified_free": 8,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 270,
-    "link_ok": 259,
-    "link_bad": 6,
+    "link_ok": 262,
+    "link_bad": 3,
     "link_unchecked": 13,
-    "topics_without_verified_link": 1
+    "topics_without_verified_link": 0
    }
   },
   {
@@ -2055,17 +2055,17 @@
    "topics": 93,
    "counts": {
     "resources": 124,
-    "shown": 116,
-    "removed": 8,
+    "shown": 119,
+    "removed": 5,
     "added": 10,
     "verified_free": 10,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 114,
-    "link_ok": 116,
+    "link_ok": 119,
     "link_bad": 1,
-    "link_unchecked": 7,
+    "link_unchecked": 4,
     "topics_without_verified_link": 2
    }
   },
@@ -2086,8 +2086,8 @@
     "needs_review": 0,
     "not_reviewed": 66,
     "link_ok": 109,
-    "link_bad": 1,
-    "link_unchecked": 14,
+    "link_bad": 3,
+    "link_unchecked": 12,
     "topics_without_verified_link": 2
    }
   },
@@ -2099,17 +2099,17 @@
    "topics": 53,
    "counts": {
     "resources": 164,
-    "shown": 135,
-    "removed": 29,
+    "shown": 136,
+    "removed": 28,
     "added": 1,
     "verified_free": 1,
     "uncertain": 0,
     "replaced": 1,
     "needs_review": 0,
     "not_reviewed": 162,
-    "link_ok": 146,
+    "link_ok": 147,
     "link_bad": 4,
-    "link_unchecked": 14,
+    "link_unchecked": 13,
     "topics_without_verified_link": 0
    }
   },
@@ -2143,36 +2143,36 @@
    "topics": 116,
    "counts": {
     "resources": 386,
-    "shown": 312,
-    "removed": 74,
+    "shown": 315,
+    "removed": 71,
     "added": 11,
     "verified_free": 13,
     "uncertain": 0,
     "replaced": 0,
     "needs_review": 0,
     "not_reviewed": 373,
-    "link_ok": 331,
+    "link_ok": 334,
     "link_bad": 4,
-    "link_unchecked": 51,
+    "link_unchecked": 48,
     "topics_without_verified_link": 1
    }
   }
  ],
  "totals": {
-  "resources": 28113,
-  "shown": 23671,
-  "removed": 4442,
+  "resources": 28143,
+  "shown": 24033,
+  "removed": 4110,
   "added": 1374,
   "verified_free": 1787,
-  "uncertain": 75,
+  "uncertain": 74,
   "replaced": 62,
   "needs_review": 9,
-  "not_reviewed": 26180,
-  "link_ok": 24454,
-  "link_bad": 382,
-  "link_unchecked": 3277,
-  "topics_without_verified_link": 239
+  "not_reviewed": 26211,
+  "link_ok": 24818,
+  "link_bad": 386,
+  "link_unchecked": 2939,
+  "topics_without_verified_link": 208
  },
  "verification_entries": 382,
- "linkcheck_entries": 22513
+ "linkcheck_entries": 22547
 }
