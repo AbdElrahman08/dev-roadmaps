@@ -1,18 +1,18 @@
 {
- "repo_commit": "2b4c613df666c96b51b25fcc9512de3f76636043",
+ "repo_commit": "fade4b54a5566bac39b7d4f4af9e33bf933e8387",
  "roadmaps": [
   {
    "slug": "ai-agents",
    "page_fetched": true,
    "page_ai_course_titles_without_links": 10,
    "page_partner_promo": false,
-   "page_topics": 102,
-   "repo_topics": 102,
+   "page_topics": 145,
+   "repo_topics": 149,
    "topics_only_in_page": 0,
-   "topics_only_in_repo": 0,
-   "repo_resource_links": 285,
+   "topics_only_in_repo": 4,
+   "repo_resource_links": 486,
    "page_resource_buttons": 0,
-   "inventory_resources": 287
+   "inventory_resources": 487
   },
   {
    "slug": "ai-data-scientist",
@@ -36,9 +36,9 @@
    "repo_topics": 192,
    "topics_only_in_page": 2,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 490,
+   "repo_resource_links": 492,
    "page_resource_buttons": 1,
-   "inventory_resources": 500
+   "inventory_resources": 502
   },
   {
    "slug": "ai-product-builder",
@@ -51,7 +51,7 @@
    "topics_only_in_repo": 1,
    "repo_resource_links": 128,
    "page_resource_buttons": 1,
-   "inventory_resources": 139
+   "inventory_resources": 138
   },
   {
    "slug": "ai-red-teaming",
@@ -62,9 +62,9 @@
    "repo_topics": 64,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 196,
+   "repo_resource_links": 195,
    "page_resource_buttons": 0,
-   "inventory_resources": 196
+   "inventory_resources": 195
   },
   {
    "slug": "android",
@@ -202,12 +202,12 @@
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
    "page_topics": 140,
-   "repo_topics": 151,
+   "repo_topics": 140,
    "topics_only_in_page": 0,
-   "topics_only_in_repo": 11,
-   "repo_resource_links": 459,
+   "topics_only_in_repo": 0,
+   "repo_resource_links": 440,
    "page_resource_buttons": 0,
-   "inventory_resources": 463
+   "inventory_resources": 444
   },
   {
    "slug": "cloud-computing",
@@ -253,13 +253,13 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 113,
-   "repo_topics": 116,
-   "topics_only_in_page": 1,
-   "topics_only_in_repo": 4,
-   "repo_resource_links": 235,
+   "page_topics": 111,
+   "repo_topics": 117,
+   "topics_only_in_page": 0,
+   "topics_only_in_repo": 6,
+   "repo_resource_links": 239,
    "page_resource_buttons": 0,
-   "inventory_resources": 235
+   "inventory_resources": 239
   },
   {
    "slug": "computer-science",
@@ -309,9 +309,9 @@
    "repo_topics": 301,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 679,
+   "repo_resource_links": 680,
    "page_resource_buttons": 0,
-   "inventory_resources": 689
+   "inventory_resources": 690
   },
   {
    "slug": "data-analyst",
@@ -322,9 +322,9 @@
    "repo_topics": 102,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 3,
-   "repo_resource_links": 196,
+   "repo_resource_links": 197,
    "page_resource_buttons": 0,
-   "inventory_resources": 206
+   "inventory_resources": 207
   },
   {
    "slug": "data-engineer",
@@ -335,9 +335,9 @@
    "repo_topics": 187,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 3,
-   "repo_resource_links": 392,
+   "repo_resource_links": 393,
    "page_resource_buttons": 0,
-   "inventory_resources": 424
+   "inventory_resources": 425
   },
   {
    "slug": "datastructures-and-algorithms",
@@ -348,9 +348,9 @@
    "repo_topics": 107,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 149,
+   "repo_resource_links": 150,
    "page_resource_buttons": 0,
-   "inventory_resources": 209
+   "inventory_resources": 210
   },
   {
    "slug": "design-system",
@@ -491,9 +491,9 @@
    "repo_topics": 97,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 3,
-   "repo_resource_links": 313,
+   "repo_resource_links": 314,
    "page_resource_buttons": 0,
-   "inventory_resources": 317
+   "inventory_resources": 318
   },
   {
    "slug": "frontend",
@@ -504,9 +504,9 @@
    "repo_topics": 120,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 396,
+   "repo_resource_links": 395,
    "page_resource_buttons": 0,
-   "inventory_resources": 397
+   "inventory_resources": 396
   },
   {
    "slug": "frontend-beginner",
@@ -543,9 +543,9 @@
    "repo_topics": 144,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 258,
+   "repo_resource_links": 256,
    "page_resource_buttons": 1,
-   "inventory_resources": 275
+   "inventory_resources": 273
   },
   {
    "slug": "git-github",
@@ -604,13 +604,13 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 130,
-   "repo_topics": 142,
-   "topics_only_in_page": 2,
-   "topics_only_in_repo": 14,
-   "repo_resource_links": 311,
+   "page_topics": 131,
+   "repo_topics": 130,
+   "topics_only_in_page": 1,
+   "topics_only_in_repo": 0,
+   "repo_resource_links": 295,
    "page_resource_buttons": 0,
-   "inventory_resources": 311
+   "inventory_resources": 295
   },
   {
    "slug": "html",
@@ -634,9 +634,9 @@
    "repo_topics": 142,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 473,
+   "repo_resource_links": 475,
    "page_resource_buttons": 0,
-   "inventory_resources": 479
+   "inventory_resources": 481
   },
   {
    "slug": "ios",
@@ -868,9 +868,9 @@
    "repo_topics": 146,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 15,
-   "repo_resource_links": 301,
+   "repo_resource_links": 300,
    "page_resource_buttons": 0,
-   "inventory_resources": 341
+   "inventory_resources": 340
   },
   {
    "slug": "product-design",
@@ -1180,9 +1180,9 @@
    "repo_topics": 147,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 217,
+   "repo_resource_links": 218,
    "page_resource_buttons": 0,
-   "inventory_resources": 229
+   "inventory_resources": 230
   },
   {
    "slug": "technical-writer",
@@ -1245,9 +1245,9 @@
    "repo_topics": 53,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 35,
-   "repo_resource_links": 163,
+   "repo_resource_links": 164,
    "page_resource_buttons": 0,
-   "inventory_resources": 164
+   "inventory_resources": 165
   },
   {
    "slug": "vue",

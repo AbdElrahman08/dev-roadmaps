@@ -1,16 +1,16 @@
 {
- "fetched_at": "2026-12-07T13:47:22Z",
+ "fetched_at": "2026-12-14T19:36:37Z",
  "results": [
   {
    "slug": "ai-agents",
    "url": "https://roadmap.sh/api/v1-official-roadmap/ai-agents",
    "status": "ok",
-   "nodes": 192,
-   "updatedAt": "2026-11-21T16:24:27.916Z",
+   "nodes": 219,
+   "updatedAt": "2026-12-14T11:14:29.345Z",
    "title": {
     "card": "AI Agents",
     "page": "AI Agents",
-    "_id": "6b01c4cb4ae751aa57ed9ac7"
+    "_id": "6b1fcf943dc9ea7d7e93be55"
    }
   },
   {
@@ -30,11 +30,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/ai-engineer",
    "status": "ok",
    "nodes": 283,
-   "updatedAt": "2026-11-30T19:06:48.145Z",
+   "updatedAt": "2026-12-09T10:45:24.892Z",
    "title": {
     "card": "AI Engineer",
     "page": "AI Engineer",
-    "_id": "6b0dc9479e41227f5e59ee82"
+    "_id": "6b1931413dc9ea7d7e93a14a"
    }
   },
   {
@@ -42,11 +42,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/ai-product-builder",
    "status": "ok",
    "nodes": 95,
-   "updatedAt": "2026-11-21T16:23:24.257Z",
+   "updatedAt": "2026-12-09T11:12:25.473Z",
    "title": {
     "card": "AI Product Builders",
     "page": "AI Product Builder",
-    "_id": "6b01c57a4ae751aa57ed9b37"
+    "_id": "6b1937983dc9ea7d7e93a527"
    }
   },
   {
@@ -126,11 +126,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/backend",
    "status": "ok",
    "nodes": 225,
-   "updatedAt": "2026-11-20T17:13:32.294Z",
+   "updatedAt": "2026-12-09T10:19:50.297Z",
    "title": {
     "card": "Backend",
     "page": "Backend Developer",
-    "_id": "6986094d45613096ac8d34a0"
+    "_id": "6b192b453dc9ea7d7e939d91"
    }
   },
   {
@@ -186,11 +186,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/claude-code",
    "status": "ok",
    "nodes": 182,
-   "updatedAt": "2026-11-30T18:33:23.900Z",
+   "updatedAt": "2026-12-09T10:46:36.820Z",
    "title": {
     "card": "Claude Code",
     "page": "Claude Code",
-    "_id": "6b0dc1729e41227f5e59ecba"
+    "_id": "6b19318b3dc9ea7d7e93a175"
    }
   },
   {
@@ -233,12 +233,12 @@
    "slug": "codex",
    "url": "https://roadmap.sh/api/v1-official-roadmap/codex",
    "status": "ok",
-   "nodes": 141,
-   "updatedAt": "2026-11-23T16:01:08.920Z",
+   "nodes": 139,
+   "updatedAt": "2026-12-14T12:13:40.210Z",
    "title": {
     "card": "Codex",
     "page": "Codex",
-    "_id": "6b0463434ae751aa57eda1cd"
+    "_id": "6b1fdd733dc9ea7d7e93be8d"
    }
   },
   {
@@ -378,11 +378,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/devsecops",
    "status": "ok",
    "nodes": 131,
-   "updatedAt": "2026-06-10T12:50:33.026Z",
+   "updatedAt": "2026-12-09T08:55:49.369Z",
    "title": {
     "card": "DevSecOps",
     "page": "DevSecOps",
-    "_id": "6a295d97d5b55a91aab0ec8b"
+    "_id": "6b1917943dc9ea7d7e939d54"
    }
   },
   {
@@ -450,11 +450,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/forward-deployed-engineer",
    "status": "ok",
    "nodes": 142,
-   "updatedAt": "2026-11-20T17:17:22.850Z",
+   "updatedAt": "2026-12-09T10:45:52.332Z",
    "title": {
     "card": "Forward Deployed Engineer",
     "page": "Forward Deployed Engineer",
-    "_id": "6af6d1bbdb5536d0f18ac0db"
+    "_id": "6b19315e3dc9ea7d7e93a15f"
    }
   },
   {
@@ -462,11 +462,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/frontend",
    "status": "ok",
    "nodes": 156,
-   "updatedAt": "2026-11-20T17:14:01.531Z",
+   "updatedAt": "2026-12-09T10:21:05.111Z",
    "title": {
     "card": "Frontend",
     "page": "Frontend Developer",
-    "_id": "6a2671afac1c5fa9928ab4b6"
+    "_id": "6b192b8f3dc9ea7d7e939db3"
    }
   },
   {
@@ -557,12 +557,12 @@
    "slug": "grok-build",
    "url": "https://roadmap.sh/api/v1-official-roadmap/grok-build",
    "status": "ok",
-   "nodes": 157,
-   "updatedAt": "2026-12-03T15:56:15.835Z",
+   "nodes": 158,
+   "updatedAt": "2026-12-09T08:22:35.681Z",
    "title": {
     "card": "Grok Build",
     "page": "Grok Build",
-    "_id": "6b11911e9e41227f5e5a0cab"
+    "_id": "6b190fca3dc9ea7d7e9397b6"
    }
   },
   {
@@ -834,11 +834,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/prompt-engineering",
    "status": "ok",
    "nodes": 108,
-   "updatedAt": "2026-11-21T16:24:29.438Z",
+   "updatedAt": "2026-12-09T10:57:53.458Z",
    "title": {
     "card": "Prompt & Context Engineering",
     "page": "Prompt & Context Engineering",
-    "_id": "6b009d434ae751aa57ed9892"
+    "_id": "6b1934303dc9ea7d7e93a450"
    }
   },
   {
@@ -1079,11 +1079,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/system-design",
    "status": "ok",
    "nodes": 201,
-   "updatedAt": "2026-11-20T17:21:17.099Z",
+   "updatedAt": "2026-12-08T12:16:26.397Z",
    "title": {
     "card": "System Design",
     "page": "System Design Roadmap",
-    "_id": "69a6b82e3258582713dc3de5"
+    "_id": "6b17f518cc38cb326a217ff5"
    }
   },
   {
@@ -1139,11 +1139,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/vibe-coding",
    "status": "ok",
    "nodes": 95,
-   "updatedAt": "2026-11-21T16:24:24.751Z",
+   "updatedAt": "2026-12-09T10:58:28.079Z",
    "title": {
     "card": "Vibe Coding",
     "page": "Vibe Coding",
-    "_id": "6b01c4974ae751aa57ed9ab4"
+    "_id": "6b1934523dc9ea7d7e93a463"
    }
   },
   {
