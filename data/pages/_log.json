@@ -1,16 +1,16 @@
 {
- "fetched_at": "2026-12-14T19:36:37Z",
+ "fetched_at": "2026-12-21T10:51:37Z",
  "results": [
   {
    "slug": "ai-agents",
    "url": "https://roadmap.sh/api/v1-official-roadmap/ai-agents",
    "status": "ok",
-   "nodes": 219,
-   "updatedAt": "2026-12-14T11:14:29.345Z",
+   "nodes": 227,
+   "updatedAt": "2026-12-15T11:35:36.159Z",
    "title": {
     "card": "AI Agents",
     "page": "AI Agents",
-    "_id": "6b1fcf943dc9ea7d7e93be55"
+    "_id": "6b2125baad70881a1fae45fc"
    }
   },
   {
@@ -186,11 +186,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/claude-code",
    "status": "ok",
    "nodes": 182,
-   "updatedAt": "2026-12-09T10:46:36.820Z",
+   "updatedAt": "2026-12-15T11:17:30.230Z",
    "title": {
     "card": "Claude Code",
     "page": "Claude Code",
-    "_id": "6b19318b3dc9ea7d7e93a175"
+    "_id": "6b2121c9ad70881a1fae4528"
    }
   },
   {
@@ -234,11 +234,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/codex",
    "status": "ok",
    "nodes": 139,
-   "updatedAt": "2026-12-14T12:13:40.210Z",
+   "updatedAt": "2026-12-15T11:19:10.122Z",
    "title": {
     "card": "Codex",
     "page": "Codex",
-    "_id": "6b1fdd733dc9ea7d7e93be8d"
+    "_id": "6b21222cad70881a1fae4551"
    }
   },
   {
@@ -558,11 +558,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/grok-build",
    "status": "ok",
    "nodes": 158,
-   "updatedAt": "2026-12-09T08:22:35.681Z",
+   "updatedAt": "2026-12-15T11:21:00.206Z",
    "title": {
     "card": "Grok Build",
     "page": "Grok Build",
-    "_id": "6b190fca3dc9ea7d7e9397b6"
+    "_id": "6b21229aad70881a1fae45a0"
    }
   },
   {
@@ -1079,11 +1079,11 @@
    "url": "https://roadmap.sh/api/v1-official-roadmap/system-design",
    "status": "ok",
    "nodes": 201,
-   "updatedAt": "2026-12-08T12:16:26.397Z",
+   "updatedAt": "2026-12-17T10:07:37.676Z",
    "title": {
     "card": "System Design",
     "page": "System Design Roadmap",
-    "_id": "6b17f518cc38cb326a217ff5"
+    "_id": "6b23b468ad70881a1fae4b00"
    }
   },
   {

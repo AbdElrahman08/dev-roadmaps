@@ -23,7 +23,7 @@
 "sql"
 ]
 },
-"built_at": "2026-12-14T19:49:08Z",
+"built_at": "2026-12-21T10:52:51Z",
 "verified_on": "2026-11-05",
 "providers": {
 "Harvard CS50": {
@@ -2122,6 +2122,21 @@
 "cost": "free"
 },
 {
+"id": "godot-godot-getting-started",
+"title": "Godot: getting started",
+"provider": "Godot docs",
+"url": "https://docs.godotengine.org/en/stable/getting_started/introduction/index.html",
+"format": "Docs",
+"level": "Beginner",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-21T10:51:41Z"
+},
+"cost": "open"
+},
+{
 "id": "robert-game-programming-patterns",
 "title": "Game Programming Patterns",
 "provider": "Robert Nystrom",
@@ -2947,6 +2962,21 @@
 "cost": "open"
 },
 {
+"id": "al-automate-the-boring-stuff-with-python",
+"title": "Automate the Boring Stuff with Python",
+"provider": "Al Sweigart",
+"url": "https://automatetheboringstuff.com/",
+"format": "Book",
+"level": "Beginner",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-21T10:51:53Z"
+},
+"cost": "open"
+},
+{
 "id": "python-packaging-python-projects",
 "title": "Packaging Python projects",
 "provider": "Python Packaging Authority",
@@ -3727,6 +3757,21 @@
 "cost": "open"
 },
 {
+"id": "brian-beej-s-guide-to-c-programming",
+"title": "Beej's Guide to C Programming",
+"provider": "Brian Hall",
+"url": "https://beej.us/guide/bgc/",
+"format": "Book",
+"level": "Beginner",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-21T10:51:54Z"
+},
+"cost": "open"
+},
+{
 "id": "jens-modern-c",
 "title": "Modern C",
 "provider": "Jens Gustedt",
@@ -3753,6 +3798,21 @@
 "check": {
 "verdict": "ok",
 "checked_at": "2026-12-14T19:46:00Z"
+},
+"cost": "open"
+},
+{
+"id": "brian-beej-s-guide-to-network-programming",
+"title": "Beej's Guide to Network Programming",
+"provider": "Brian Hall",
+"url": "https://beej.us/guide/bgnet/",
+"format": "Book",
+"level": "Intermediate",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-21T10:51:54Z"
 },
 "cost": "open"
 },
@@ -3963,6 +4023,21 @@
 "check": {
 "verdict": "ok",
 "checked_at": "2026-12-14T19:37:02Z"
+},
+"cost": "open"
+},
+{
+"id": "laravel-laravel-bootcamp",
+"title": "Laravel starter kits",
+"provider": "Laravel",
+"url": "https://laravel.com/docs/starter-kits",
+"format": "Docs",
+"level": "Beginner",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-21T10:51:43Z"
 },
 "cost": "open"
 },
@@ -4511,6 +4586,21 @@
 "check": {
 "verdict": "ok",
 "checked_at": "2026-12-14T19:39:23Z"
+},
+"cost": "open"
+},
+{
+"id": "mit-mit-6-5840-distributed-systems",
+"title": "MIT 6.5840 Distributed Systems",
+"provider": "MIT",
+"url": "https://pdos.csail.mit.edu/6.824/",
+"format": "Lectures + labs",
+"level": "Advanced",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-21T10:51:55Z"
 },
 "cost": "open"
 },
@@ -6619,6 +6709,21 @@
 "check": {
 "verdict": "ok",
 "checked_at": "2026-12-14T19:38:04Z"
+},
+"cost": "open"
+},
+{
+"id": "godot-your-first-2d-game",
+"title": "Your first 2D game",
+"provider": "Godot docs",
+"url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html",
+"format": "Tutorial",
+"level": "Beginner",
+"note": "",
+"provider_evidence": null,
+"check": {
+"verdict": "ok",
+"checked_at": "2026-12-21T10:51:41Z"
 },
 "cost": "open"
 },
@@ -9734,7 +9839,9 @@
 "title_ar": "محرّك ألعاب",
 "why": "Godot is free and open source.",
 "why_ar": "Godot مجاني ومفتوح المصدر.",
-"courses": [],
+"courses": [
+"godot-godot-getting-started"
+],
 "kind": "step",
 "level": "foundation"
 },
@@ -9811,6 +9918,17 @@
 },
 "tracks": [
 {
+"id": "godot",
+"title": "Godot",
+"title_ar": "Godot",
+"for": "Free and open source, great for 2D and indie 3D.",
+"for_ar": "مجاني ومفتوح المصدر، ممتاز للألعاب ثنائية الأبعاد والمستقلة.",
+"courses": [
+"godot-your-first-2d-game"
+],
+"next": []
+},
+{
 "id": "unity",
 "title": "Unity",
 "title_ar": "Unity",
@@ -9847,7 +9965,7 @@
 ]
 }
 ],
-"course_count": 14
+"course_count": 15
 },
 {
 "id": "multiplayer-backend",
@@ -11499,7 +11617,9 @@
 "title_ar": "استخدمها",
 "why": "Automate everyday tasks.",
 "why_ar": "أتمت المهام اليومية.",
-"courses": [],
+"courses": [
+"al-automate-the-boring-stuff-with-python"
+],
 "kind": "step",
 "level": "foundation"
 },
@@ -11563,7 +11683,7 @@
 "outcome_ar": "تستطيع كتابة برامج بايثون واختبارها وتغليفها."
 },
 "tracks": [],
-"course_count": 9
+"course_count": 10
 },
 {
 "id": "java",
@@ -12925,7 +13045,8 @@
 "why": "CS50 starts in C.",
 "why_ar": "CS50 يبدأ بلغة C.",
 "courses": [
-"cs50x"
+"cs50x",
+"brian-beej-s-guide-to-c-programming"
 ],
 "kind": "step",
 "level": "foundation"
@@ -12947,7 +13068,8 @@
 "why": "Debugging and network programming.",
 "why_ar": "تصحيح الأخطاء وبرمجة الشبكات.",
 "courses": [
-"gnu-debugging-with-gdb"
+"gnu-debugging-with-gdb",
+"brian-beej-s-guide-to-network-programming"
 ],
 "kind": "step",
 "level": "core"
@@ -12996,7 +13118,7 @@
 "outcome_ar": "تستطيع كتابة برامج C منخفضة المستوى وتصحيحها."
 },
 "tracks": [],
-"course_count": 9
+"course_count": 11
 },
 {
 "id": "rust",
@@ -13343,6 +13465,7 @@
 "why": "Build an app with the official bootcamp.",
 "why_ar": "ابنِ تطبيقًا مع المعسكر الرسمي.",
 "courses": [
+"laravel-laravel-bootcamp",
 "laravel-laravel-documentation"
 ],
 "kind": "step",
@@ -13403,7 +13526,7 @@
 "outcome_ar": "تستطيع بناء تطبيق Laravel كامل واختباره."
 },
 "tracks": [],
-"course_count": 10
+"course_count": 11
 },
 {
 "id": "django",
@@ -14244,7 +14367,8 @@
 "why": "Consistency, replication and consensus.",
 "why_ar": "الاتساق والنسخ والإجماع.",
 "courses": [
-"martin-distributed-systems-lecture-notes"
+"martin-distributed-systems-lecture-notes",
+"mit-mit-6-5840-distributed-systems"
 ],
 "kind": "step",
 "level": "advanced"
@@ -14306,7 +14430,7 @@
 "outcome_ar": "تستطيع تصميم نظام قابل للتوسّع والدفاع عن اختياراتك في مقابلة."
 },
 "tracks": [],
-"course_count": 13
+"course_count": 14
 },
 {
 "id": "api-design",
@@ -17158,48 +17282,6 @@
 "id": "linuxjourney",
 "title": "Linux Journey",
 "url": "https://linuxjourney.com/",
-"reason": "blocked"
-},
-{
-"id": "godot-godot-getting-started",
-"title": "Godot: getting started",
-"url": "https://docs.godotengine.org/en/stable/getting_started/introduction/index.html",
-"reason": "blocked"
-},
-{
-"id": "al-automate-the-boring-stuff-with-python",
-"title": "Automate the Boring Stuff with Python",
-"url": "https://automatetheboringstuff.com/",
-"reason": "error"
-},
-{
-"id": "brian-beej-s-guide-to-c-programming",
-"title": "Beej's Guide to C Programming",
-"url": "https://beej.us/guide/bgc/",
-"reason": "error"
-},
-{
-"id": "brian-beej-s-guide-to-network-programming",
-"title": "Beej's Guide to Network Programming",
-"url": "https://beej.us/guide/bgnet/",
-"reason": "error"
-},
-{
-"id": "laravel-laravel-bootcamp",
-"title": "Laravel starter kits",
-"url": "https://laravel.com/docs/starter-kits",
-"reason": "blocked"
-},
-{
-"id": "mit-mit-6-5840-distributed-systems",
-"title": "MIT 6.5840 Distributed Systems",
-"url": "https://pdos.csail.mit.edu/6.824/",
-"reason": "error"
-},
-{
-"id": "godot-your-first-2d-game",
-"title": "Your first 2D game",
-"url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html",
 "reason": "blocked"
 }
 ]

@@ -1,18 +1,18 @@
 {
- "repo_commit": "fade4b54a5566bac39b7d4f4af9e33bf933e8387",
+ "repo_commit": "23cee2ec578ac7ae58e0835ea8ea0afa0212a876",
  "roadmaps": [
   {
    "slug": "ai-agents",
    "page_fetched": true,
    "page_ai_course_titles_without_links": 10,
    "page_partner_promo": false,
-   "page_topics": 145,
+   "page_topics": 149,
    "repo_topics": 149,
-   "topics_only_in_page": 0,
+   "topics_only_in_page": 4,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 486,
+   "repo_resource_links": 487,
    "page_resource_buttons": 0,
-   "inventory_resources": 487
+   "inventory_resources": 488
   },
   {
    "slug": "ai-data-scientist",
@@ -140,9 +140,9 @@
    "repo_topics": 156,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 526,
+   "repo_resource_links": 531,
    "page_resource_buttons": 0,
-   "inventory_resources": 528
+   "inventory_resources": 533
   },
   {
    "slug": "backend-beginner",
@@ -201,10 +201,10 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 140,
+   "page_topics": 139,
    "repo_topics": 140,
    "topics_only_in_page": 0,
-   "topics_only_in_repo": 0,
+   "topics_only_in_repo": 1,
    "repo_resource_links": 440,
    "page_resource_buttons": 0,
    "inventory_resources": 444
@@ -253,10 +253,10 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 111,
+   "page_topics": 110,
    "repo_topics": 117,
    "topics_only_in_page": 0,
-   "topics_only_in_repo": 6,
+   "topics_only_in_repo": 7,
    "repo_resource_links": 239,
    "page_resource_buttons": 0,
    "inventory_resources": 239
@@ -604,10 +604,10 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 131,
-   "repo_topics": 130,
-   "topics_only_in_page": 1,
-   "topics_only_in_repo": 0,
+   "page_topics": 130,
+   "repo_topics": 131,
+   "topics_only_in_page": 0,
+   "topics_only_in_repo": 1,
    "repo_resource_links": 295,
    "page_resource_buttons": 0,
    "inventory_resources": 295
@@ -1178,11 +1178,11 @@
    "page_partner_promo": false,
    "page_topics": 147,
    "repo_topics": 147,
-   "topics_only_in_page": 0,
-   "topics_only_in_repo": 0,
-   "repo_resource_links": 218,
+   "topics_only_in_page": 1,
+   "topics_only_in_repo": 1,
+   "repo_resource_links": 351,
    "page_resource_buttons": 0,
-   "inventory_resources": 230
+   "inventory_resources": 363
   },
   {
    "slug": "technical-writer",
