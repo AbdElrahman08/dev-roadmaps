@@ -1,5 +1,5 @@
 {
- "repo_commit": "23cee2ec578ac7ae58e0835ea8ea0afa0212a876",
+ "repo_commit": "27ec4d87599f5684305bee9a3ee41f9a1da9bb50",
  "roadmaps": [
   {
    "slug": "ai-agents",
@@ -10,9 +10,9 @@
    "repo_topics": 149,
    "topics_only_in_page": 4,
    "topics_only_in_repo": 4,
-   "repo_resource_links": 487,
+   "repo_resource_links": 490,
    "page_resource_buttons": 0,
-   "inventory_resources": 488
+   "inventory_resources": 491
   },
   {
    "slug": "ai-data-scientist",
@@ -32,13 +32,13 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 10,
    "page_partner_promo": false,
-   "page_topics": 193,
-   "repo_topics": 192,
-   "topics_only_in_page": 2,
+   "page_topics": 192,
+   "repo_topics": 193,
+   "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 492,
+   "repo_resource_links": 561,
    "page_resource_buttons": 1,
-   "inventory_resources": 502
+   "inventory_resources": 570
   },
   {
    "slug": "ai-product-builder",
@@ -114,9 +114,9 @@
    "repo_topics": 146,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 351,
+   "repo_resource_links": 350,
    "page_resource_buttons": 1,
-   "inventory_resources": 368
+   "inventory_resources": 367
   },
   {
    "slug": "aws",
@@ -205,9 +205,9 @@
    "repo_topics": 140,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 1,
-   "repo_resource_links": 440,
+   "repo_resource_links": 437,
    "page_resource_buttons": 0,
-   "inventory_resources": 444
+   "inventory_resources": 441
   },
   {
    "slug": "cloud-computing",
@@ -253,9 +253,9 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 110,
+   "page_topics": 111,
    "repo_topics": 117,
-   "topics_only_in_page": 0,
+   "topics_only_in_page": 1,
    "topics_only_in_repo": 7,
    "repo_resource_links": 239,
    "page_resource_buttons": 0,
@@ -582,9 +582,9 @@
    "repo_topics": 172,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 471,
+   "repo_resource_links": 475,
    "page_resource_buttons": 0,
-   "inventory_resources": 473
+   "inventory_resources": 477
   },
   {
    "slug": "graphql",
@@ -604,9 +604,9 @@
    "page_fetched": true,
    "page_ai_course_titles_without_links": 0,
    "page_partner_promo": false,
-   "page_topics": 130,
+   "page_topics": 131,
    "repo_topics": 131,
-   "topics_only_in_page": 0,
+   "topics_only_in_page": 1,
    "topics_only_in_repo": 1,
    "repo_resource_links": 295,
    "page_resource_buttons": 0,
@@ -751,9 +751,9 @@
    "repo_topics": 150,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 333,
+   "repo_resource_links": 330,
    "page_resource_buttons": 0,
-   "inventory_resources": 355
+   "inventory_resources": 352
   },
   {
    "slug": "mlops",
@@ -816,9 +816,9 @@
    "repo_topics": 113,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 253,
+   "repo_resource_links": 252,
    "page_resource_buttons": 0,
-   "inventory_resources": 262
+   "inventory_resources": 261
   },
   {
    "slug": "openclaw",
@@ -842,9 +842,9 @@
    "repo_topics": 120,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 139,
+   "repo_resource_links": 140,
    "page_resource_buttons": 0,
-   "inventory_resources": 143
+   "inventory_resources": 144
   },
   {
    "slug": "postgresql-dba",
@@ -920,9 +920,9 @@
    "repo_topics": 87,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 246,
+   "repo_resource_links": 247,
    "page_resource_buttons": 0,
-   "inventory_resources": 246
+   "inventory_resources": 247
   },
   {
    "slug": "python-data-analysis",
@@ -1063,9 +1063,9 @@
    "repo_topics": 165,
    "topics_only_in_page": 0,
    "topics_only_in_repo": 0,
-   "repo_resource_links": 371,
+   "repo_resource_links": 368,
    "page_resource_buttons": 1,
-   "inventory_resources": 395
+   "inventory_resources": 392
   },
   {
    "slug": "seo",
